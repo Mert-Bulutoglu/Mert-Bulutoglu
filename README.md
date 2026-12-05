@@ -13,86 +13,69 @@ I enjoy solving complex technical problems, designing maintainable architectures
 - ⚙️ Experienced in **REST APIs, Background Jobs, Messaging & Third-Party Integrations**
 - 🤖 AI-assisted development with **Cursor, Claude & ChatGPT**
 - 🌱 Continuously learning and improving my software engineering skills
-- 📫 Reach me at **mertbulutoglu95@gmail.com**
+- 📫 Reach me at [**mertbulutoglu95@gmail.com**](mailto\:mertbulutoglu95@gmail.com)
 
 ---
 
 ### 🤝 Connect with me
 
-<p align="left">
-  <a href="https://linkedin.com/in/mert-bulutoğlu" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:mertbulutoglu95@gmail.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="40" height="40" alt="Email"/>
-  </a>
-</p>
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/mert-bulutoğlu](https://linkedin.com/in/mert-bulutoğlu)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:mertbulutoglu95\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ### 🛠️ Languages & Technologies
 
 #### Backend Development
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40" height="40" alt="C#"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" width="40" height="40" alt=".NET"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="40" height="40" alt="ASP.NET Core"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cs,dotnet](https://skillicons.dev/icons?i=cs,dotnet)" height="45" alt="C# and .NET"/>
+\</p>
+
+**Technologies:** ASP.NET Core, Entity Framework Core, REST APIs, Clean Architecture, FluentValidation, JWT, Background Jobs, MassTransit.
 
 #### Frontend Development
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="40" height="40" alt="Angular"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="40" height="40" alt="Bootstrap"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter"/>
-</p>
 
-#### Databases & Caching
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="40" height="40" alt="SQL Server"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40" height="40" alt="Redis"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg" width="40" height="40" alt="Elasticsearch"/>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap,flutter](https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap,flutter)" height="45" alt="Frontend Technologies"/>
+\</p>
+
+#### Databases, Caching & Search
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,redis,elasticsearch](https://skillicons.dev/icons?i=mysql,postgres,redis,elasticsearch)" height="45" alt="Database Technologies"/>   \<img src="[https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" height="28" alt="Microsoft SQL Server"/> \</p>
+
+**Technologies:** Microsoft SQL Server, PostgreSQL, MySQL, Redis, Elasticsearch, Kibana.
 
 #### DevOps, Messaging & Tools
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" width="40" height="40" alt="RabbitMQ"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="40" height="40" alt="Postman"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" width="40" height="40" alt="Azure"/>
-</p>
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker,git,github,postman,azure](https://skillicons.dev/icons?i=docker,git,github,postman,azure)" height="45" alt="Development Tools"/>   \<img src="[https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge\&logo=rabbitmq\&logoColor=white)" height="28" alt="RabbitMQ"/> \</p>
 
 #### AI-Powered Development
-<p align="left">
-  <img src="https://cdn.simpleicons.org/openai" width="40" height="40" alt="OpenAI"/>
-  <img src="https://cdn.simpleicons.org/claude" width="40" height="40" alt="Claude"/>
-  <img src="https://cdn.simpleicons.org/cursor" width="40" height="40" alt="Cursor"/>
-</p>
+
+\<p align="left">   \<img src="[https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" alt="OpenAI"/>   \<img src="[https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=claude\&logoColor=white)" alt="Claude"/>   \<img src="[https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white](https://img.shields.io/badge/Cursor-000000?style=for-the-badge\&logo=cursor\&logoColor=white)" alt="Cursor"/> \</p>
 
 ---
 
 ### 📊 GitHub Statistics
 
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=mert-bulutoglu&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mert-bulutoglu&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mert-bulutoglu\&theme=github_dark)" width="100%" alt="GitHub Profile Summary"/>
+\</p>
 
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mert-bulutoglu&layout=compact&theme=transparent&hide_border=true" alt="Top Languages"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mert-bulutoglu&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mert-bulutoglu\&theme=github_dark)" height="170" alt="GitHub Statistics"/>
+&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mert-bulutoglu&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mert-bulutoglu\&theme=github_dark)" height="170" alt="Most Used Languages"/>
+\</p>
 
-<p>
-  <img align="center" src="https://streak-stats.demolab.com?user=mert-bulutoglu&theme=transparent&hide_border=true" alt="GitHub Streak"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=mert-bulutoglu&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=mert-bulutoglu\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak"/>
+\</p>
 
 ---
 
